@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Asistencia</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm">
+    <div class="container-fluid">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="/logo.png" alt="Logo" width="40" height="40"
+             class="d-inline-block align-text-top rounded-circle me-2">
+        <span class="fw-bold">Portal FDI</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuFDI" aria-controls="menuFDI" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuFDI">
+        <div class="ms-auto d-flex gap-2">
+          <a class="btn btn-outline-light" href="/menu.html">Menu</a>
+          <a class="btn btn-outline-light" href="/login.html">Inscripción</a>
+          <a class="btn btn-outline-light" href="/inscripcion.html">Registro de Materia</a>
+          <a class="btn btn-sm btn-light text-primary fw-bold" href="/asistencia.html">Asistencia</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <div class="container mt-5">
+    <div class="card shadow-sm p-4">
+      <h1 class="text-center mb-3">Asistencia</h1>
+      <hr>
+      <form method="post" action="https://fi.jcaguilar.dev/v1/escuela/asistencia">
+        <div class="mb-3">
+          <label for="a1" class="form-label">ID Inscripción</label>
+          <input id="a1" name="id_inscripcion" type="number" class="form-control" required>
+        </div>
+        <div class="mb-3">
+          <label for="a2" class="form-label">ID Estudiante</label>
+          <input id="a2" name="id_estudiante" type="number" class="form-control" required>
+        </div>
+        <div class="mb-3">
+          <label for="id_materia" class="form-label">Materia</label>
+          <select id="id_materia" name="id_materia" class="form-select">
+            <option value="19">Diseño Web</option>
+            <option value="2">Base de Datos 1</option>
+            <option value="11">Metodología de la Investigación</option>
+            <option value="10">Programación Avanzada</option>
+          </select>
+        </div>
+        <div class="mb-3">
+          <label for="a4" class="form-label">Fecha</label>
+          <input id="a4" name="fecha" type="date" class="form-control" required>
+        </div>
+        <div class="text-center">
+          <button type="submit" class="btn btn-primary px-4">Enviar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
